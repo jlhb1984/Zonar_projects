@@ -83,7 +83,7 @@ void loop() {
       delay(10);
     //}//Of the sensor 1.
 
-    delay(105000); //105 ms.
+    delay(1000); //105 ms.
 
     //Sensor 2.
 
@@ -125,7 +125,7 @@ void loop() {
       delay(10);
     //}//Of the sensor 2.
 
-    delay(150000); //150 ms.
+    delay(1000); //150 ms.
 
    
     /*
