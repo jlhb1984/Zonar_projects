@@ -1,6 +1,7 @@
 import serial
+from datetime import datetime
 
-#This code run in the virtual environment venv_fastapi in Git window. 
+#This code run in the virtual environment venv_fastapi in Git window or any other with pip serial installed. 
 #Delete the file sensor_readings.csv before running the code. The code will create a new file
 #and append the data to it.
 
@@ -18,6 +19,6 @@ while True:
         #data = ser.readline().decode('utf-8', errors='ignore').strip()
         data = ser.read(9)#.decode('utf-8', errors='ignore').strip()
         print(data.hex())  # Print the raw data in hexadecimal format
-
+        date_=datetime.now()
         with open('sensor_readings.csv', 'a') as file:
-            file.write(f"{data.hex()}\n")
+            file.write(f"{date_},{data.hex()}\n")
