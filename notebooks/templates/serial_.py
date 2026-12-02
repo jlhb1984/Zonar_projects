@@ -17,7 +17,7 @@ print("Listening...")
 while True:
     if ser.in_waiting > 0:
         #data = ser.readline().decode('utf-8', errors='ignore').strip()
-        data = ser.read(9)#.decode('utf-8', errors='ignore').strip()
+        data = ser.read(1)#.decode('utf-8', errors='ignore').strip()
         print(data.hex())  # Print the raw data in hexadecimal format
         date_=datetime.now()
         with open('sensor_readings.csv', 'a') as file:
