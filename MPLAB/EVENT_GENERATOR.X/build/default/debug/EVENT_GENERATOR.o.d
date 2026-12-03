@@ -1,7 +1,5 @@
 build/default/debug/EVENT_GENERATOR.o.d \
  build/default/debug/EVENT_GENERATOR.o: EVENT_GENERATOR.c \
- c:\program\ files\microchip\xc8\v3.10\avr\lib\gcc\avr\5.4.0\include\xc.h \
- c:\program\ files\microchip\xc8\v3.10\avr\lib\gcc\avr\5.4.0\include\cci.h \
  c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\io.h \
  c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\sfr_defs.h \
  c:\program\ files\microchip\xc8\v3.10\avr\avr\include\inttypes.h \
@@ -15,11 +13,7 @@ build/default/debug/EVENT_GENERATOR.o.d \
  c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\common.h \
  c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\fuse.h \
  c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\lock.h \
- c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\builtins.h
-
-c:\program\ files\microchip\xc8\v3.10\avr\lib\gcc\avr\5.4.0\include\xc.h:
-
-c:\program\ files\microchip\xc8\v3.10\avr\lib\gcc\avr\5.4.0\include\cci.h:
+ c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\interrupt.h
 
 c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\io.h:
 
@@ -47,4 +41,4 @@ c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\fuse.h:
 
 c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\lock.h:
 
-c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\builtins.h:
+c:\program\ files\microchip\xc8\v3.10\avr\avr\include\avr\interrupt.h:
