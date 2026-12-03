@@ -33,8 +33,8 @@ ISR(ADC_vect){
     low_byte=ADCL;
     high_byte=ADCH,
     //PORTB=ADCL;
-    OCR1AL=low_byte;
-    OCR1AH=high_byte;
+    OCR1AH=high_byte;        
+    OCR1AL=low_byte;    
     TIMSK|=(1<<OCIE1A);
     sei();
 }
