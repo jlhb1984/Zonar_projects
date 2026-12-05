@@ -8,7 +8,7 @@ from datetime import datetime
 # Open the serial port
 ser = serial.Serial(
     port='COM29',      # Change to your COM port
-    baudrate=57600,    # Must match the device baud rate
+    baudrate=2400,    # Must match the device baud rate
     timeout=30
 )
 
