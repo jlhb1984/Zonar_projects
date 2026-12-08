@@ -3,12 +3,12 @@
  * Author: Jose.Hurtado
  *
  * Created on 5 de diciembre de 2026, 02:00 PM
-  * Analog input: ADC0 PA0.
+ * Analog input: ADC0 PA0.
+ * TIMER1 COMP ON: PB0.
  * INT0: PD2.
  * OC1A: PD5.
- * TX: PD1.
- * PB0: TIMER1 COMP ON.
- * PD1: TX.
+ * RX: PD0.
+ * TX: PD1. * 
  * Program read inforamtion from a sensor, save 24 data and send to PX with
  * RS232 output PD1 with TTL-RS232 INTERFACE-5V POWER SUPPLY AND GND CONNECTED.
  */

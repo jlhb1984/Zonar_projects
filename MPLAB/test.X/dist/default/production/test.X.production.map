@@ -16,6 +16,7 @@ Discarded input sections
  .text          0x0000000000000000        0x0 build/default/production/test.o
  .data          0x0000000000000000        0x0 build/default/production/test.o
  .bss           0x0000000000000000        0x0 build/default/production/test.o
+ .bss.j         0x0000000000000000        0x1 build/default/production/test.o
  .bss.dv_l      0x0000000000000000       0x18 build/default/production/test.o
  .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
  .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
@@ -382,33 +383,32 @@ END GROUP
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x0000000000000000      0x8ec
+.debug_info     0x0000000000000000      0x842
  *(.debug_info .gnu.linkonce.wi.*)
  .debug_info    0x0000000000000000      0x52e C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/xc8/avr/lib/avr5/crtatmega16a.o
- .debug_info    0x000000000000052e      0x3be build/default/production/test.o
+ .debug_info    0x000000000000052e      0x314 build/default/production/test.o
 
-.debug_abbrev   0x0000000000000000      0x5fa
+.debug_abbrev   0x0000000000000000      0x56d
  *(.debug_abbrev)
  .debug_abbrev  0x0000000000000000      0x4e7 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/xc8/avr/lib/avr5/crtatmega16a.o
- .debug_abbrev  0x00000000000004e7      0x113 build/default/production/test.o
+ .debug_abbrev  0x00000000000004e7       0x86 build/default/production/test.o
 
-.debug_line     0x0000000000000000      0x33a
+.debug_line     0x0000000000000000      0x29f
  *(.debug_line .debug_line.* .debug_line_end)
  .debug_line    0x0000000000000000      0x115 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/xc8/avr/lib/avr5/crtatmega16a.o
- .debug_line    0x0000000000000115      0x225 build/default/production/test.o
+ .debug_line    0x0000000000000115      0x18a build/default/production/test.o
 
-.debug_frame    0x0000000000000000       0x78
+.debug_frame    0x0000000000000000       0x64
  *(.debug_frame)
- .debug_frame   0x0000000000000000       0x78 build/default/production/test.o
+ .debug_frame   0x0000000000000000       0x64 build/default/production/test.o
 
 .debug_str      0x0000000000000000      0x1af
  *(.debug_str)
  .debug_str     0x0000000000000000      0x1af C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/xc8/avr/lib/avr5/crtatmega16a.o
  .debug_str     0x00000000000001af        0x0 build/default/production/test.o
 
-.debug_loc      0x0000000000000000       0x48
+.debug_loc
  *(.debug_loc)
- .debug_loc     0x0000000000000000       0x48 build/default/production/test.o
 
 .debug_macinfo
  *(.debug_macinfo)
@@ -443,83 +443,79 @@ LOAD data_init
  .note.gnu.avr.deviceinfo
                 0x0000000000000000       0x3c C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/xc8/avr/lib/avr5/crtatmega16a.o
 
-.bss.j          0x0000000000800078        0x1
- .bss.j         0x0000000000800078        0x1 build/default/production/test.o
-                0x0000000000800078                j
-
-.bss.i          0x0000000000800079        0x1
- .bss.i         0x0000000000800079        0x1 build/default/production/test.o
-                0x0000000000800079                i
+.bss.i          0x0000000000800078        0x1
+ .bss.i         0x0000000000800078        0x1 build/default/production/test.o
+                0x0000000000800078                i
 
 .bss.dv_h       0x0000000000800060       0x18
  .bss.dv_h      0x0000000000800060       0x18 build/default/production/test.o
                 0x0000000000800060                dv_h
 
-.text.__vector_1
-                0x00000000000000ae       0x70
- .text.__vector_1
-                0x00000000000000ae       0x70 build/default/production/test.o
-                0x00000000000000ae                __vector_1
-
 .text.__vector_14
-                0x000000000000011e       0x4c
+                0x00000000000000ae       0x5a
  .text.__vector_14
-                0x000000000000011e       0x4c build/default/production/test.o
-                0x000000000000011e                __vector_14
+                0x00000000000000ae       0x5a build/default/production/test.o
+                0x00000000000000ae                __vector_14
 
-.text.main      0x000000000000016a       0x3e
- .text.main     0x000000000000016a       0x3e build/default/production/test.o
-                0x000000000000016a                main
+.text.main      0x0000000000000108       0x38
+ .text.main     0x0000000000000108       0x38 build/default/production/test.o
+                0x0000000000000108                main
 
-.text.exit      0x00000000000001a8       0x16
- .text.exit     0x00000000000001a8       0x16 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
-                0x00000000000001a8                exit
+.text.exit      0x0000000000000140       0x16
+ .text.exit     0x0000000000000140       0x16 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+                0x0000000000000140                exit
 
 .text.__vector_6
-                0x00000000000001be       0x12
+                0x0000000000000156       0x12
  .text.__vector_6
-                0x00000000000001be       0x12 build/default/production/test.o
-                0x00000000000001be                __vector_6
+                0x0000000000000156       0x12 build/default/production/test.o
+                0x0000000000000156                __vector_6
 
-.text           0x00000000000001d0        0x4
- .text          0x00000000000001d0        0x4 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/xc8/avr/lib/avr5/crtatmega16a.o
-                0x00000000000001d0                __vector_12
-                0x00000000000001d0                __bad_interrupt
-                0x00000000000001d0                __vector_3
-                0x00000000000001d0                __vector_11
-                0x00000000000001d0                __vector_13
-                0x00000000000001d0                __vector_17
-                0x00000000000001d0                __vector_19
-                0x00000000000001d0                __vector_7
-                0x00000000000001d0                __vector_5
-                0x00000000000001d0                __vector_4
-                0x00000000000001d0                __vector_9
-                0x00000000000001d0                __vector_2
-                0x00000000000001d0                __vector_15
-                0x00000000000001d0                __vector_8
-                0x00000000000001d0                __vector_10
-                0x00000000000001d0                __vector_16
-                0x00000000000001d0                __vector_18
-                0x00000000000001d0                __vector_20
+.text.__vector_11
+                0x0000000000000168        0xa
+ .text.__vector_11
+                0x0000000000000168        0xa build/default/production/test.o
+                0x0000000000000168                __vector_11
 
-.text._Exit     0x00000000000001d4        0x4
- .text._Exit    0x00000000000001d4        0x4 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
-                0x00000000000001d4                _Exit
+.text           0x0000000000000172        0x4
+ .text          0x0000000000000172        0x4 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/xc8/avr/lib/avr5/crtatmega16a.o
+                0x0000000000000172                __vector_1
+                0x0000000000000172                __vector_12
+                0x0000000000000172                __bad_interrupt
+                0x0000000000000172                __vector_3
+                0x0000000000000172                __vector_13
+                0x0000000000000172                __vector_17
+                0x0000000000000172                __vector_19
+                0x0000000000000172                __vector_7
+                0x0000000000000172                __vector_5
+                0x0000000000000172                __vector_4
+                0x0000000000000172                __vector_9
+                0x0000000000000172                __vector_2
+                0x0000000000000172                __vector_15
+                0x0000000000000172                __vector_8
+                0x0000000000000172                __vector_10
+                0x0000000000000172                __vector_16
+                0x0000000000000172                __vector_18
+                0x0000000000000172                __vector_20
+
+.text._Exit     0x0000000000000176        0x4
+ .text._Exit    0x0000000000000176        0x4 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+                0x0000000000000176                _Exit
 
 .text.__dummy_fini
-                0x00000000000001d8        0x2
+                0x000000000000017a        0x2
  .text.__dummy_fini
-                0x00000000000001d8        0x2 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
-                0x00000000000001d8                _fini
+                0x000000000000017a        0x2 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+                0x000000000000017a                _fini
 
 .text.__dummy_funcs_on_exit
-                0x00000000000001da        0x2
+                0x000000000000017c        0x2
  .text.__dummy_funcs_on_exit
-                0x00000000000001da        0x2 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
-                0x00000000000001da                __funcs_on_exit
+                0x000000000000017c        0x2 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+                0x000000000000017c                __funcs_on_exit
 
 .text.__dummy_simulator_exit
-                0x00000000000001dc        0x2
+                0x000000000000017e        0x2
  .text.__dummy_simulator_exit
-                0x00000000000001dc        0x2 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
-                0x00000000000001dc                __simulator_exit
+                0x000000000000017e        0x2 c:/program files/microchip/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+                0x000000000000017e                __simulator_exit
