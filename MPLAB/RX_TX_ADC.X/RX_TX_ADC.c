@@ -4,9 +4,9 @@
  *
  * Created on 8 de diciembre de 2026, 01:10 PM
  * Analog input: ADC0 PA0.
- * OC1A: PD5. * 
  * RX: PD0
  * TX: PD1.
+ * OC1A: PD5.
  * Program read inforamtion from a sensor, save 24 data and send to PX with
  * RS232 output PD1.
  */
