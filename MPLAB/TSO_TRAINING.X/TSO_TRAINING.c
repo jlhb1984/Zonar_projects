@@ -20,6 +20,7 @@ ISR(ADC_vect){
     cli();
     //dv_l[i]=ADCL;
     PORTB=ADCH;
+    PORTC=ADCL;
     ADCSRA=0b00001000;  //ADEN_1,ADCS_START_0,ADATE_0,ADIF,ADIE_1,ADPS2_0,ADPS1_0,ADPSO_0.
     while (!(UCSRA & (1 << UDRE)));
     UDR=ADCH;
@@ -40,7 +41,8 @@ ISR(TIMER1_COMPA_vect){
 int main(void) {
     /* Replace with your application code */
     DDRA=0b11111110;
-    DDRB=0b11111111;    
+    DDRB=0b11111111; 
+    DDRC = (1 << PC6) | (1 << PC7);
     DDRD=0b01110010;    //OC2_IN,ICP1_OUT,OC1A_OUT,OC1B_OUT,INT1_IN,INT0_IN,TXD_OUT,RXD_IN.
     UDR=0;
     
